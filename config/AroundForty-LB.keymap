@@ -41,12 +41,6 @@
             layers = <0 1 2>;
         };
 
-        Win-US_Num-Toggle {
-            bindings = <&tog 6>;
-            key-positions = <20 24>;
-            layers = <0>;
-        };
-
         Win_New_Tab {
             bindings = <&kp LC(T)>;
             key-positions = <3 2>;
@@ -442,8 +436,8 @@
 
         Scroll {
             bindings = <
-&trans  &kp LG(PLUS)      &kp LC(LS(NUMBER_1))  &BT1_Layer1  &trans    &trans  &kp C_VOLUME_UP    &trans  &kp C_BRIGHTNESS_INC  &trans
-&trans  &mt LCTRL LG(N0)  &kp LC(LS(NUMBER_3))  &BT0_Layer0  &trans    &trans  &kp C_VOLUME_DOWN  &trans  &kp C_BRIGHTNESS_DEC  &trans
+&trans  &kp LG(PLUS)      &kp LC(LS(NUMBER_3))  &BT1_Layer1  &trans    &trans  &kp C_VOLUME_UP    &trans  &kp C_BRIGHTNESS_INC  &trans
+&trans  &mt LCTRL LG(N0)  &kp LC(LS(NUMBER_1))  &BT0_Layer0  &tog 7    &trans  &kp C_VOLUME_DOWN  &trans  &kp C_BRIGHTNESS_DEC  &trans
 &trans  &kp LG(MINUS)     &BT3_Layer2           &BT2_Layer2  &trans    &trans  &trans             &trans  &kp C_MUTE            &trans  &trans  &trans
 &trans  &trans                                               &mo 9     &trans  &trans             &trans  &trans                &trans  &trans  &trans
             >;
